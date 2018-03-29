@@ -25,9 +25,9 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 | saveImage | exportImage ||
 | getDirectlyModifiableVisualProperties | getVisualPropertyNames ||
 | getZoom | getNetworkZoom ||
-| setZoom | setNetworkZoom ||
+| setZoom | setNetworkZoomBypass ||
 | getCenter | getNetworkCenter ||
-| setCenter | setNetworkCenter ||
+| setCenter | setNetworkCenterBypass ||
 | deleteAllWindows | deleteAllNetworks ||
 | deleteWindow | deleteNetwork ||
 | getWindowList | getNetworkList ||
@@ -40,3 +40,6 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 | save/restoreLayout | layoutCopyCat ||
 | get/setNodePositions | layoutCopyCat ||
 | pluginVersion | cytoscapeVersionInfo | the new function offers additional info |
+| renameCytoscapeNetwork | renameNetwork ||
+| selectFirstNeighborsOfSelectedNodes | selectFirstNeighbors ||
+| sfn | selectFirstNeighbors ||
