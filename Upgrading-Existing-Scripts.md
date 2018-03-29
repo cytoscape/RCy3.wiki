@@ -13,12 +13,18 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 4. All the graphNEL-specific functions are now defunct. Since you no longer need to manage a CytoscapeWindow, you no longer use functions like sendNodes, sendNodeAttribute, addGraphToGraph. Instead, these functions will need to be replaced with createNetwork... functions and loadTableData.
 5. The functions for get/setNodePositions and save/restoreLayout have been replaced with a single layoutCopycat function.
 6. The redraw function is no longer needed. In order to set a layout, you can simply use setVisualStyle.
-7. Other deprecations of note:
-   * pluginVersion -> cytoscapeVersionInfo
-   * getGraphFromCyWindow -> createGraphFromNetwork
-   * existing.CytoscapeWindow -> getNetworkSuid
-   * createWindowFromSelection -> createSubnetwork("selected")
-   * copyCytoscapeNetwork -> cloneNetwork
-   * saveImage -> exportImage
-   * getDirectlyModifiableVisualProperties -> getVisualPropertyNames
-   * get/setZoom or Center -> get/setNetworkZoom or Center
+
+### Table of renamed and replaced functions
+| old function | new function | comments |
+|----|----|----|
+| pluginVersion | cytoscapeVersionInfo ||
+| getGraphFromCyWindow | createGraphFromNetwork ||
+| existing.CytoscapeWindow | getNetworkSuid ||
+| createWindowFromSelection | createSubnetwork("selected") ||
+| copyCytoscapeNetwork | cloneNetwork ||
+| saveImage | exportImage ||
+| getDirectlyModifiableVisualProperties | getVisualPropertyNames ||
+| getZoom | getNetworkZoom ||
+| setZoom | setNetworkZoom ||
+| getCenter | getNetworkCenter ||
+| setCenter | setNetworkCenter ||
