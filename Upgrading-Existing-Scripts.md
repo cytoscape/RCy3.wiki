@@ -33,4 +33,4 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 | set...Direct | set...Bypass | bug fixed: bypasses are now persistent |
 | set...Rule | set...Mapping |
 | setDefault... | set...Default |
-| CytoscapeWindow | createNetworkFromGraph | returns a network SUID rather than an object |
+| CytoscapeWindow | createNetworkFromGraph | returns network SUID rather than an object |
