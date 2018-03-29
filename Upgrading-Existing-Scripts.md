@@ -43,3 +43,4 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 | renameCytoscapeNetwork | renameNetwork ||
 | selectFirstNeighborsOfSelectedNodes | selectFirstNeighbors ||
 | sfn | selectFirstNeighbors ||
+| showGraphicsDetails | toggleGraphicsDetails ||
