@@ -39,4 +39,4 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 | CytoscapeWindow | createNetworkFromGraph | returns network SUID rather than an object |
 | save/restoreLayout | layoutCopyCat ||
 | get/setNodePositions | layoutCopyCat ||
-| pluginVersion | cytoscapeVersionInfo()[["apiVersion"]] | the new function offers additional info |
+| pluginVersion | cytoscapeVersionInfo | the new function offers additional info |
