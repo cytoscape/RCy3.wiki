@@ -52,4 +52,3 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 If this upgrade simply takes too much or effort for your needs, then you can continue to rely on the last versions of RCy3 prior to 2.0:
 * [archived releases at bioconductor](https://www.bioconductor.org/packages/3.6/bioc/html/RCy3.html)
 * [archived git repo (for development)](https://github.com/tmuetze/Bioconductor_RCy3_the_new_RCytoscape)
-* 
