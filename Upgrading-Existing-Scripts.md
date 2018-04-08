@@ -60,6 +60,45 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 | sfn | selectFirstNeighbors ||
 | showGraphicsDetails | toggleGraphicsDetails ||
 
+### Table of defunct functions no longer supported
+| defunct function | comments |
+|----|----|
+| addCyEdge ||
+| addCyNode ||
+| addGraphToGraph ||
+| connectToNewestCyWindow ||
+| cy2.edge.names ||
+| cyPlot ||
+| demoSimpleGraph | see makeSimpleGraph|
+| displayGraph | see createNetworkFromGraph|
+| eda ||
+| eda.names ||
+| getAdjacentEdgeNames | use selectNodes, selectEdgesAdjacentToSelectedNodes |
+| getAttributeClassNames ||
+| getDefaultEdgeReverseSelectionColor | no longer exists in Cytoscape |
+| getDefaultNodeReverseSelectionColor | no longer exists in Cytoscape |
+| getGraph | see createGraphFromNetwork|
+| getNodePosition | see getNodeProperty |
+| getViewCoordinates ||
+| initEdgeAttribute ||
+| initNodeAttribute ||
+| makeRandomGraph | see makeSimpleGraph |
+| noa ||
+| noa.names ||
+| predictTimeToDisplayGraph ||
+| raiseWindow ||
+| sendEdges ||
+| sendNodes ||
+| setCommandProperties | see commandsRun |
+| setDefaultEdgeReverseSelectionColor | no longer exists in Cytoscape |
+| setDefaultNodeReverseSelectionColor | no longer exists in Cytoscape |
+| setEdgeAttributes | see loadTableData |
+| setGraph ||
+| setNodeAttributes | see loadTableData |
+| setNodePosition | see setNodePropertyBypass |
+| setTooltipDismissDelay ||
+| setTooltipInitialDelay ||
+| setWindowSize ||
 
 ### It is just not going to work!
 If this upgrade simply takes too much or effort for your needs, then you can continue to rely on the last versions of RCy3 prior to 2.0:
