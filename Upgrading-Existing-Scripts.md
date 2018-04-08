@@ -17,35 +17,48 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 ### Table of renamed and replaced functions
 | old function | new function | comments |
 |----|----|----|
-| pluginVersion | cytoscapeVersionInfo ||
-| getGraphFromCyWindow | createGraphFromNetwork ||
-| existing.CytoscapeWindow | getNetworkSuid ||
+| createWindow | createNetworkFromGraph | returns network SUID rather than an object |
 | createWindowFromSelection | createSubnetwork("selected") ||
 | copyCytoscapeNetwork | cloneNetwork ||
-| saveImage | exportImage ||
-| getDirectlyModifiableVisualProperties | getVisualPropertyNames ||
-| getZoom | getNetworkZoom ||
-| setZoom | setNetworkZoomBypass ||
-| getCenter | getNetworkCenter ||
-| setCenter | setNetworkCenterBypass ||
+| CytoscapeWindow | createNetworkFromGraph | returns network SUID rather than an object |
 | deleteAllWindows | deleteAllNetworks ||
 | deleteWindow | deleteNetwork ||
-| getWindowList | getNetworkList ||
-| getWindowCount | getNetworkCount ||
-| getWindowID | getNetworkSuid ||
-| set...Direct | set...Bypass | bug fixed: bypasses are now persistent |
-| set...Rule | set...Mapping |
-| setDefault... | set...Default |
-| CytoscapeWindow | createNetworkFromGraph | returns network SUID rather than an object |
-| save/restoreLayout | layoutCopyCat ||
-| get/setNodePositions | layoutCopyCat ||
-| pluginVersion | cytoscapeVersionInfo | the new function offers additional info |
-| renameCytoscapeNetwork | renameNetwork ||
-| selectFirstNeighborsOfSelectedNodes | selectFirstNeighbors ||
-| sfn | selectFirstNeighbors ||
-| showGraphicsDetails | toggleGraphicsDetails ||
+| deleteEdgeAttribute | deleteTableColumn(attribute.name,'edge') ||
+| deleteNodeAttribute | deleteTableColumn(attribute.name,'node') ||
+| existing.CytoscapeWindow | getNetworkSuid ||
+| fitSelectedContent | fitContent(selected.only = TRUE) ||
 | getAllNodeAttributes | getTableColumns() ||
 | getAllEdgeAttributes | getTableColumns('edge') ||
+| getCenter | getNetworkCenter ||
+| getCommandNames | commandsHelp ||
+| getCommandsWithinNamespace | commandsHelp(namespace) ||
+| getDirectlyModifiableVisualProperties | getVisualPropertyNames ||
+| getEdgeAttribute |  getTableValue('edge',edge.name, attribute.name) ||
+| getEdgeAttributeNames |  getTableColumnNames('edge') ||
+| getGraphFromCyWindow | createGraphFromNetwork ||
+| getNodeAttribute |  getTableValue('node',node.name, attribute.name) ||
+| getNodeAttributeNames |  getTableColumnNames('node') ||
+| getNodePositions | getNodeProperty | NODE_X_LOCATION, NODE_Y_LOCATION |
+| getWindowCount | getNetworkCount ||
+| getWindowID | getNetworkSuid ||
+| getWindowList | getNetworkList ||
+| getZoom | getNetworkZoom ||
+| ping | cytoscapePing ||
+| pluginVersion | cytoscapeVersionInfo | the new function offers additional info |
+| renameCytoscapeNetwork | renameNetwork ||
+| saveImage | exportImage ||
+| save/restoreLayout | layoutCopyCat ||
+| saveNetwork |  saveSession ||
+| selectEdgesConnectedBySelectedNodes |  selectEdgesConnectingSelectedNodes ||
+| selectFirstNeighborsOfSelectedNodes | selectFirstNeighbors ||
+| setCenter | setNetworkCenterBypass ||
+| setNodePositions | setNodePropertyBypass | NODE_X_LOCATION, NODE_Y_LOCATION |
+| setDefault... | set...Default |
+| set...Direct | set...Bypass | bug fixed: bypasses are now persistent |
+| set...Rule | set...Mapping |
+| setZoom | setNetworkZoomBypass ||
+| sfn | selectFirstNeighbors ||
+| showGraphicsDetails | toggleGraphicsDetails ||
 
 
 ### It is just not going to work!
