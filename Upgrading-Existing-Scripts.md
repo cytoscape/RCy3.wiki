@@ -38,7 +38,7 @@ Here are some tips for upgrading existing scripts to work with RCy3 2.0.0 and gr
 | getGraphFromCyWindow | createGraphFromNetwork ||
 | getNodeAttribute |  getTableValue('node',node.name, attribute.name) ||
 | getNodeAttributeNames |  getTableColumnNames('node') ||
-| getNodePositions | getNodeProperty | NODE_X_LOCATION, NODE_Y_LOCATION |
+| getNodePositions | getNodePosition ||
 | getWindowCount | getNetworkCount ||
 | getWindowID | getNetworkSuid ||
 | getWindowList | getNetworkList ||
